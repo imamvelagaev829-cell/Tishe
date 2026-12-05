@@ -1,0 +1,16 @@
+{
+  "name": "Тише",
+  "short_name": "Тише",
+  "description": "Переписка без шума",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1210",
+  "theme_color": "#0a1210",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" },
+    { "src": "icon.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "maskable" }
+  ]
+}
